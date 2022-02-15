@@ -4,10 +4,6 @@ This is a helpful wiki with resources to learn more about [cryptocurrency](https
 
 As we like to say around here, Hahai!
 
-# Index
+# Where is the content?
 
-- Concepts
-- Analysis
-- Quick Tips and HOWTOs
-- Strategy
-- Tools
+Look to the index on the right-hand side.
