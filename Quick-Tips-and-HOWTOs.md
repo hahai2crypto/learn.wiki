@@ -1,3 +1,13 @@
 # Tips
 
 # HOWTOs
+
+## Cryptocurrency Exchanges
+
+## Bitcoin
+
+## Ethereum
+
+## CRO
+
+- [How do I convert fiat currency or another currency into CRO?]()
