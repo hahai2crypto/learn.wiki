@@ -1,5 +1,7 @@
 # Tips
 
+## OPSEC: Watch Your Own Back!
+
 # HOWTOs
 
 ## Cryptocurrency Exchanges
