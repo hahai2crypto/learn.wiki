@@ -4,3 +4,10 @@
 
 # Tools for Smart Phones
 
+# Other Tools
+
+## Hardware Wallets
+
+- [Ledger](https://www.ledger.com/)
+- [Trezor](https://trezor.io/)
+
