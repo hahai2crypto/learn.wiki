@@ -1,4 +1,4 @@
-Sometimes, you will use DeFi platforms on Cronos, or maybe another blockhain, here are some possible scenarios, and the best way to fix them.
+Sometimes, you will use DeFi platforms on Cronos, or maybe another blockchain, here are some possible scenarios, and the best way to fix them.
 
 # Cronos
 
